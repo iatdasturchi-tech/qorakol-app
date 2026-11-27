@@ -23,7 +23,7 @@
   matchMedia('(prefers-color-scheme: dark)').addEventListener && matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { try { const p = JSON.parse(ls.get('qec_prefs', '{}')); if (p.theme === 'auto') applyTheme('auto', p.accent); } catch (e) { /* ok */ } });
 
   /* ---------- umumiy ---------- */
-  const logoImg = () => '<img class="logo-day" src="assets/logo-day.png" alt="logo"><img class="logo-night" src="assets/logo-night.png" alt="logo">';
+  const logoImg = () => '<img class="logo-day" src="logo-day.png" alt="logo"><img class="logo-night" src="logo-night.png" alt="logo">';
   let toastT;
   function toast(msg, bad) { const t = $('#toast'); t.textContent = msg; t.className = 'show' + (bad ? ' bad' : ''); clearTimeout(toastT); toastT = setTimeout(() => t.className = '', bad ? 4200 : 2200); }
   const go = h => { if (location.hash === h) render(); else location.hash = h; };

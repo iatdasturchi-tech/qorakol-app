@@ -153,7 +153,7 @@
   }
 
   Q.init = async function () {
-    SQL = await initSqlJs({ locateFile: f => 'vendor/' + f });
+    SQL = await initSqlJs({ locateFile: f => '' + f });
     const blob = await idbGet('db');
     db = blob ? new SQL.Database(blob) : new SQL.Database();
     ensureSchema();

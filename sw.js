@@ -1,6 +1,6 @@
-const CACHE = 'qec-v2';
-const FILES = ['./', 'index.html', 'style.css?v=2', 'db.js?v=1', 'bot.js?v=1', 'ui.js?v=1', 'vendor/sql-wasm.js', 'vendor/sql-wasm.wasm', 'manifest.webmanifest',
-  'assets/logo-day.png', 'assets/logo-night.png', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
+const CACHE = 'qec-v3';
+const FILES = ['./', 'index.html', 'style.css?v=2', 'db.js?v=3', 'bot.js?v=3', 'ui.js?v=3', 'sql-wasm.js', 'sql-wasm.wasm', 'manifest.webmanifest',
+  'logo-day.png', 'logo-night.png', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {

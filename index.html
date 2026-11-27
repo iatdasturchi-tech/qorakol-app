@@ -11,24 +11,24 @@
 <meta name="apple-mobile-web-app-title" content="Qorako’l">
 <meta name="format-detection" content="telephone=no">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icons/icon-180.png">
-<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <div id="auth" hidden></div>
 <div id="shell" hidden>
-  <header class="top"><button id="back" hidden aria-label="Orqaga">‹</button><div class="brand"><img class="logo-day" src="assets/logo-day.png" alt=""><img class="logo-night" src="assets/logo-night.png" alt=""></div><h1 id="ttl"></h1></header>
+  <header class="top"><button id="back" hidden aria-label="Orqaga">‹</button><div class="brand"><img class="logo-day" src="logo-day.png" alt=""><img class="logo-night" src="logo-night.png" alt=""></div><h1 id="ttl"></h1></header>
   <main id="app"></main>
   <nav id="nav"></nav>
 </div>
 <div id="toast" role="status"></div>
 <div id="boot">Yuklanmoqda…</div>
 <script>window.APP_VERSION='1.0';</script>
-<script src="vendor/sql-wasm.js"></script>
-<script src="db.js?v=1"></script>
-<script src="bot.js?v=1"></script>
-<script src="ui.js?v=1"></script>
+<script src="sql-wasm.js"></script>
+<script src="db.js?v=3"></script>
+<script src="bot.js?v=3"></script>
+<script src="ui.js?v=3"></script>
 <script>
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 </script>
